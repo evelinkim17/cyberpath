@@ -1,7 +1,24 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
 import Home from "./pages/Home/Home";
+import Roadmap from "./pages/Roadmap/Roadmap";
+import Lesson from "./pages/Lesson/Lesson";
+import Dashboard from "./pages/Dashboard/Dashboard";
 
 function App() {
-  return <Home />;
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+
+        <Route path="/roadmap" element={<Roadmap />} />
+
+        <Route path="/lesson" element={<Lesson />} />
+
+        <Route path="/dashboard" element={<Dashboard />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
 export default App;

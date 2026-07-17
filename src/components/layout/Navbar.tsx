@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 export default function Navbar() {
   return (
     <nav className="sticky top-0 z-50 border-b border-slate-800 bg-slate-950/80 backdrop-blur">
@@ -9,30 +10,30 @@ export default function Navbar() {
 
         <div className="flex items-center gap-8">
 
-          <a
-            href="#"
+          <Link
+            to="/roadmap"
             className="text-slate-300 transition hover:text-blue-500"
           >
             Roadmaps
-          </a>
+          </Link>
 
-          <a
-            href="#"
+          <Link
+            to="/lesson"
             className="text-slate-300 transition hover:text-blue-500"
           >
             Lessons
-          </a>
+          </Link>
 
-          <a
-            href="#"
+          <Link
+            to="/dashboard"
             className="text-slate-300 transition hover:text-blue-500"
           >
             Dashboard
-          </a>
+          </Link>
 
-          <button className="rounded-lg bg-blue-600 px-5 py-2 font-medium transition hover:bg-blue-500">
+          <Link to="/roadmap" className="rounded-lg bg-blue-600 px-5 py-2 font-medium transition hover:bg-blue-500">
             Get Started
-          </button>
+          </Link>
 
         </div>
       </div>
