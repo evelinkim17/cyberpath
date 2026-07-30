@@ -1,4 +1,9 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Navigate,
+} from "react-router-dom";
 
 import Home from "./pages/Home/Home";
 import Roadmap from "./pages/Roadmap/Roadmap";
@@ -13,9 +18,20 @@ function App() {
 
         <Route path="/roadmap" element={<Roadmap />} />
 
-        <Route path="/lesson" element={<Lesson />} />
+        <Route
+          path="/lesson"
+          element={<Navigate to="/roadmap" replace />}
+        />
 
-        <Route path="/dashboard" element={<Dashboard />} />
+        <Route
+          path="/lesson/:lessonId"
+          element={<Lesson />}
+        />
+
+        <Route
+          path="/dashboard"
+          element={<Dashboard />}
+        />
       </Routes>
     </BrowserRouter>
   );

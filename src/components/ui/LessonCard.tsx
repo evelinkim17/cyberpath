@@ -1,4 +1,7 @@
+import { Link } from "react-router-dom";
+
 type LessonCardProps = {
+  id: string;
   title: string;
   duration: string;
   difficulty: string;
@@ -6,15 +9,21 @@ type LessonCardProps = {
 };
 
 export default function LessonCard({
+  id,
   title,
   duration,
   difficulty,
   completed,
 }: LessonCardProps) {
   return (
-    <div className="rounded-2xl border border-slate-800 bg-slate-900 p-6 transition hover:border-blue-500 hover:-translate-y-1">
+    <Link
+      to={`/lesson/${id}`}
+      className="block rounded-2xl border border-slate-800 bg-slate-900 p-6 transition hover:border-cyan-400 hover:bg-slate-800"
+    >
       <div className="flex items-center justify-between">
-        <h2 className="text-xl font-semibold">{title}</h2>
+        <h2 className="text-2xl font-semibold">
+          {title}
+        </h2>
 
         <span className="text-2xl">
           {completed ? "✅" : "⚪"}
@@ -25,6 +34,6 @@ export default function LessonCard({
         <span>⏱ {duration}</span>
         <span>⭐ {difficulty}</span>
       </div>
-    </div>
+    </Link>
   );
 }

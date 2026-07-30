@@ -1,44 +1,38 @@
 export const roadmap = [
   {
-    id: 1,
+    id: "what-is-cybersecurity",
     title: "What is Cybersecurity?",
     duration: "8 min",
     difficulty: "Beginner",
-    completed: true,
   },
   {
-    id: 2,
+    id: "how-computers-work",
     title: "How Computers Work",
     duration: "10 min",
     difficulty: "Beginner",
-    completed: false,
   },
   {
-    id: 3,
+    id: "operating-systems",
     title: "Operating Systems",
     duration: "12 min",
     difficulty: "Beginner",
-    completed: false,
   },
   {
-    id: 4,
+    id: "linux-basics",
     title: "Linux Basics",
     duration: "15 min",
     difficulty: "Beginner",
-    completed: false,
   },
   {
-    id: 5,
+    id: "networking",
     title: "Networking",
     duration: "20 min",
     difficulty: "Intermediate",
-    completed: false,
   },
   {
-    id:6,
-    title:"Web Basics",
-    duration:"15 min",
+    id: "web-basics",
+    title: "Web Basics",
+    duration: "15 min",
     difficulty: "Beginner",
-    completed:false,
-  }
+  },
 ];

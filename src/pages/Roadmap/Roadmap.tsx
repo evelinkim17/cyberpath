@@ -1,8 +1,11 @@
 import Navbar from "../../components/layout/Navbar";
 import LessonCard from "../../components/ui/LessonCard";
 import { roadmap } from "../../data/roadmap";
+import { getCompletedLessons } from "../../utils/progress";
 
 export default function Roadmap() {
+  const completedLessons = getCompletedLessons();
+
   return (
     <main className="min-h-screen bg-slate-950 text-white">
       <Navbar />
@@ -20,10 +23,11 @@ export default function Roadmap() {
           {roadmap.map((lesson) => (
             <LessonCard
               key={lesson.id}
+              id={lesson.id}
               title={lesson.title}
               duration={lesson.duration}
               difficulty={lesson.difficulty}
-              completed={lesson.completed}
+              completed={completedLessons.includes(lesson.id)}
             />
           ))}
         </div>
