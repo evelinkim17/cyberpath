@@ -57,4 +57,4 @@ Progress is stored locally in the browser using LocalStorage.
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/evelinkim17/cyberpath.git
