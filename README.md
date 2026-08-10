@@ -1,75 +1,60 @@
-# React + TypeScript + Vite
+cat > README.md <<'EOF'
+# CyberPath
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Learn Cybersecurity Without Feeling Overwhelmed.
 
-Currently, two official plugins are available:
+CyberPath is a beginner-friendly cybersecurity learning platform designed to make learning security concepts more structured, interactive, and approachable.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Instead of overwhelming learners with large amounts of theory, CyberPath provides short lessons, interactive activities, quizzes, and progress tracking.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Beginner-friendly cybersecurity roadmap
+- Short, structured lessons
+- Lesson-specific interactive activities
+- Multiple-choice quizzes
+- XP-based learning system
+- Lesson completion tracking
+- Progress dashboard
+- Responsive interface
 
-## Expanding the ESLint configuration
+## Learning Roadmap
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+CyberPath currently includes six lessons:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1. What is Cybersecurity?
+2. How Computers Work
+3. Operating Systems
+4. Linux Basics
+5. Networking
+6. Web Basics
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- LocalStorage
 
-```
+## How It Works
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+A learner can:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. Open the CyberPath roadmap
+2. Select a lesson
+3. Read the lesson content
+4. Complete an interactive activity
+5. Take the lesson quiz
+6. Earn XP
+7. Track completed lessons on the dashboard
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Progress is stored locally in the browser using LocalStorage.
 
-```
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL

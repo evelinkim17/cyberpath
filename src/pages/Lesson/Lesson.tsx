@@ -70,7 +70,7 @@ export default function Lesson() {
         </div>
 
         {/* Interactive Activity */}
-        <InteractiveActivity />
+        <InteractiveActivity lessonId={lesson.id} />
 
         {/*Quiz */}
         <Quiz
